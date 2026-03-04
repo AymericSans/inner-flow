@@ -6,11 +6,45 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A1A1A10B2F54CF1600C1F102 /* InnerFlowWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A1A1A1012F54CF1600C1F102 /* InnerFlowWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A1A1A10C2F54CF1600C1F102 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B0B12B9C2F54CF1600C1F102 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1A1A1062F54CF1600C1F102;
+			remoteInfo = InnerFlowWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A1A1A10A2F54CF1600C1F102 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A1A1A10B2F54CF1600C1F102 /* InnerFlowWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		A1A1A1012F54CF1600C1F102 /* InnerFlowWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = InnerFlowWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		B0B12BA42F54CF1600C1F102 /* InnerFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InnerFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		A1A1A1022F54CF1600C1F102 /* InnerFlowWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = InnerFlowWidgets;
+			sourceTree = "<group>";
+		};
 		B0B12BA62F54CF1600C1F102 /* InnerFlow */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = InnerFlow;
@@ -19,6 +53,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		A1A1A1042F54CF1600C1F102 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		B0B12BA12F54CF1600C1F102 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -33,6 +74,7 @@
 			isa = PBXGroup;
 			children = (
 				B0B12BA62F54CF1600C1F102 /* InnerFlow */,
+				A1A1A1022F54CF1600C1F102 /* InnerFlowWidgets */,
 				B0B12BA52F54CF1600C1F102 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +83,7 @@
 			isa = PBXGroup;
 			children = (
 				B0B12BA42F54CF1600C1F102 /* InnerFlow.app */,
+				A1A1A1012F54CF1600C1F102 /* InnerFlowWidgets.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,6 +91,28 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		A1A1A1062F54CF1600C1F102 /* InnerFlowWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1A1A1092F54CF1600C1F102 /* Build configuration list for PBXNativeTarget "InnerFlowWidgets" */;
+			buildPhases = (
+				A1A1A1032F54CF1600C1F102 /* Sources */,
+				A1A1A1042F54CF1600C1F102 /* Frameworks */,
+				A1A1A1052F54CF1600C1F102 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A1A1A1022F54CF1600C1F102 /* InnerFlowWidgets */,
+			);
+			name = InnerFlowWidgets;
+			packageProductDependencies = (
+			);
+			productName = InnerFlowWidgets;
+			productReference = A1A1A1012F54CF1600C1F102 /* InnerFlowWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		B0B12BA32F54CF1600C1F102 /* InnerFlow */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = B0B12BAF2F54CF1700C1F102 /* Build configuration list for PBXNativeTarget "InnerFlow" */;
@@ -55,10 +120,12 @@
 				B0B12BA02F54CF1600C1F102 /* Sources */,
 				B0B12BA12F54CF1600C1F102 /* Frameworks */,
 				B0B12BA22F54CF1600C1F102 /* Resources */,
+				A1A1A10A2F54CF1600C1F102 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				A1A1A10D2F54CF1600C1F102 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				B0B12BA62F54CF1600C1F102 /* InnerFlow */,
@@ -80,8 +147,13 @@
 				LastSwiftUpdateCheck = 2630;
 				LastUpgradeCheck = 2630;
 				TargetAttributes = {
+					A1A1A1062F54CF1600C1F102 = {
+						CreatedOnToolsVersion = 26.3;
+						ProvisioningStyle = Automatic;
+					};
 					B0B12BA32F54CF1600C1F102 = {
 						CreatedOnToolsVersion = 26.3;
+						ProvisioningStyle = Automatic;
 					};
 				};
 			};
@@ -100,11 +172,19 @@
 			projectRoot = "";
 			targets = (
 				B0B12BA32F54CF1600C1F102 /* InnerFlow */,
+				A1A1A1062F54CF1600C1F102 /* InnerFlowWidgets */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		A1A1A1052F54CF1600C1F102 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		B0B12BA22F54CF1600C1F102 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -115,6 +195,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		A1A1A1032F54CF1600C1F102 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		B0B12BA02F54CF1600C1F102 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -124,7 +211,71 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		A1A1A10D2F54CF1600C1F102 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A1A1A1062F54CF1600C1F102 /* InnerFlowWidgets */;
+			targetProxy = A1A1A10C2F54CF1600C1F102 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		A1A1A1072F54CF1600C1F102 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9G3CB45W7G;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = InnerFlowWidgets-Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aymeric.InnerFlow.InnerFlowWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1A1A1082F54CF1600C1F102 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9G3CB45W7G;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = InnerFlowWidgets-Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aymeric.InnerFlow.InnerFlowWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		B0B12BAD2F54CF1700C1F102 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -256,11 +407,13 @@
 				DEVELOPMENT_TEAM = 9G3CB45W7G;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -288,11 +441,13 @@
 				DEVELOPMENT_TEAM = 9G3CB45W7G;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -313,6 +468,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		A1A1A1092F54CF1600C1F102 /* Build configuration list for PBXNativeTarget "InnerFlowWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1A1A1072F54CF1600C1F102 /* Debug */,
+				A1A1A1082F54CF1600C1F102 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		B0B12B9F2F54CF1600C1F102 /* Build configuration list for PBXProject "InnerFlow" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

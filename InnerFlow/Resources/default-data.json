@@ -1,0 +1,136 @@
+{
+  "exercises": [
+    {
+      "id": "belly_breathing",
+      "name": "Belly Breathing",
+      "description": "Foundation breathing into the lower belly to build energy reserves at the Dan Tien and calm the nervous system.",
+      "steps": [
+        "Sit comfortably with your spine upright, or lie flat on your back.",
+        "Place both hands lightly on your lower belly, just below the navel.",
+        "Inhale slowly through the nose — let the belly expand outward like a balloon filling.",
+        "Pause briefly at the top of the inhale, feeling fullness at the Dan Tien.",
+        "Exhale slowly through the nose or mouth — let the belly gently fall back toward the spine.",
+        "With each breath, sense warmth and energy pooling at the Dan Tien.",
+        "Continue at a natural pace, aiming for 4–6 deep breaths per minute."
+      ],
+      "defaultDuration": 300
+    },
+    {
+      "id": "the_big_draw",
+      "name": "The Big Draw",
+      "description": "Emergency full-body contraction technique to pump intense sexual energy upward from the base to the crown.",
+      "steps": [
+        "Sit upright and take several slow belly breaths to build energy at the base.",
+        "On a deep inhale, squeeze the perineum firmly and draw all energy upward along the spine.",
+        "Hold the breath and simultaneously contract every muscle group — thighs, abdomen, fists, shoulders, jaw, and face.",
+        "With every muscle locked, roll your eyes upward and visualize energy shooting from the base to the crown of the head.",
+        "Hold the contraction and breath for 5–10 seconds.",
+        "Exhale forcefully with a short 'HUH' sound and release all muscles completely.",
+        "Rest for 30 seconds — feel energy distribute through your body — then repeat if desired."
+      ],
+      "defaultDuration": 120
+    },
+    {
+      "id": "the_inner_smile",
+      "name": "The Inner Smile",
+      "description": "Direct warm, smiling energy inward to each organ, refining raw energy into nourishing vitality.",
+      "steps": [
+        "Close your eyes. Take three slow belly breaths to settle the mind.",
+        "Bring a gentle, sincere smile to your face — feel warmth and softness behind the eyes.",
+        "Direct that smiling energy down to the heart. Let it soften and open. Feel gratitude.",
+        "Move the smile to the lungs — breathe warmth into them, releasing any tightness.",
+        "Smile to the liver (right side), kidneys (lower back), and spleen/stomach (left center) in turn.",
+        "For each organ, pause, breathe warm smiling energy in, and sense the organ relax and brighten.",
+        "Gather all the warm, refined energy at the navel and rest there, holding it gently."
+      ],
+      "defaultDuration": 300
+    },
+    {
+      "id": "microcosmic_orbit",
+      "name": "The Microcosmic Orbit",
+      "description": "Circulate energy in a loop up the spine and down the front channel. Chia's signature technique.",
+      "steps": [
+        "Sit with spine straight. Rest the tip of your tongue lightly on the roof of the mouth, just behind the teeth.",
+        "Bring awareness to the lower Dan Tien (two inches below the navel). Breathe here until warmth arises.",
+        "On the inhale, guide energy downward from the navel to the perineum at the base of the spine.",
+        "Continue drawing it up the spine — sacrum, lower back, between the shoulder blades, up the neck to the crown.",
+        "On the exhale, bring energy down the front channel — from the crown, through the forehead, throat, heart, and back to the navel.",
+        "Each full cycle is one orbit. You can synchronize one orbit per breath or let the energy flow independently.",
+        "Keep attention steady but soft. If the mind wanders, gently return focus to the moving energy."
+      ],
+      "defaultDuration": 900
+    },
+    {
+      "id": "six_healing_sounds",
+      "name": "The Six Healing Sounds",
+      "description": "Six sub-vocal sounds paired with organs to release stuck emotional energy (fear, anger, grief, etc.).",
+      "steps": [
+        "Lungs — 'SSSSSS': Inhale. Exhale making a soft hissing sound. Visualize sadness and grief leaving the lungs.",
+        "Kidneys — 'CHOOO': Inhale. Exhale this sound while leaning forward slightly. Release fear and insecurity.",
+        "Liver — 'SHHHH': Inhale. Exhale with this sound. Release anger, frustration, and resentment.",
+        "Heart — 'HAWWW': Inhale. Exhale this sound while opening the chest. Release excess heat and impatience.",
+        "Spleen — 'WHOOO': Inhale. Exhale this deep sound. Release worry, overthinking, and scattered energy.",
+        "Triple Warmer — 'HEEE': Inhale fully. Exhale a long 'HEEE' sound, letting the whole body soften. Balance all organ energies.",
+        "Rest in silence for a breath after each sound. Repeat the full cycle up to 3 times for deeper effect."
+      ],
+      "defaultDuration": 300
+    },
+    {
+      "id": "testicular_ovarian_breathing",
+      "name": "Testicular / Ovarian Breathing",
+      "description": "Draw sexual energy upward from the genitals breath by breath, like sipping through a straw.",
+      "steps": [
+        "Sit at the edge of a chair so the genitals hang freely, or lie flat on your back.",
+        "Relax the entire pelvic region and take a few easy belly breaths.",
+        "On the inhale, gently contract the genitals and perineum — sense energy drawing upward.",
+        "Guide the energy up through the center of the body to the navel. Hold the breath briefly.",
+        "Exhale and relax, holding the energy at the navel. Feel it settle and warm there.",
+        "On the next inhale, draw energy from the navel higher — to the solar plexus, then the heart.",
+        "Continue sipping energy upward breath by breath: heart, throat, third eye, crown. Then rest in stillness, allowing energy to settle back naturally to the Dan Tien."
+      ],
+      "defaultDuration": 600
+    }
+  ],
+  "sessions": [
+    {
+      "id": "morning",
+      "name": "Morning",
+      "subtitle": "Energize and set intention for the day",
+      "exercises": [
+        { "exerciseId": "the_inner_smile",              "duration": 300 },
+        { "exerciseId": "belly_breathing",              "duration": 180 },
+        { "exerciseId": "testicular_ovarian_breathing", "duration": 420 },
+        { "exerciseId": "microcosmic_orbit",            "duration": 600 }
+      ]
+    },
+    {
+      "id": "reset",
+      "name": "Reset",
+      "subtitle": "Recalibrate when scattered, tense, or after arousal",
+      "exercises": [
+        { "exerciseId": "belly_breathing",              "duration": 180 },
+        { "exerciseId": "testicular_ovarian_breathing", "duration": 300 },
+        { "exerciseId": "microcosmic_orbit",            "duration": 300 }
+      ]
+    },
+    {
+      "id": "evening",
+      "name": "Evening",
+      "subtitle": "Process the day and settle energy before sleep",
+      "exercises": [
+        { "exerciseId": "the_inner_smile",   "duration": 300 },
+        { "exerciseId": "six_healing_sounds","duration": 300 }
+      ]
+    }
+  ],
+  "messages": [
+    { "id": 1, "text": "Energy flows where attention goes. Well done." },
+    { "id": 2, "text": "You showed up for yourself today. That's what matters." },
+    { "id": 3, "text": "Still mind, strong body. Keep going." },
+    { "id": 4, "text": "The orbit is open. Carry this feeling forward." },
+    { "id": 5, "text": "Gentle and consistent. You're building something real." },
+    { "id": 6, "text": "Your energy is yours. You chose well today." },
+    { "id": 7, "text": "Breathe. Smile. You're exactly where you need to be." },
+    { "id": 8, "text": "One session at a time. The path is the practice." }
+  ]
+}

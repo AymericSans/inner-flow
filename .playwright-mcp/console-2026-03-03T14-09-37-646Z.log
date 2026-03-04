@@ -1,0 +1,6 @@
+[     311ms] [WARNING] Origin trial controlled feature not enabled: 'language-model'. @ https://codepen.io/zadvorsky/pen/BKJQep:1816
+[     311ms] [WARNING] Origin trial controlled feature not enabled: 'rewriter'. @ https://codepen.io/zadvorsky/pen/BKJQep:1816
+[     311ms] [WARNING] Origin trial controlled feature not enabled: 'writer'. @ https://codepen.io/zadvorsky/pen/BKJQep:1816
+[     900ms] ReferenceError: THREE is not defined
+    at https://cdpn.io/zadvorsky/fullpage/BKJQep?anon=true&view=:57:2
+[    2154ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://codepen.io/zadvorsky/pen/BKJQep:0

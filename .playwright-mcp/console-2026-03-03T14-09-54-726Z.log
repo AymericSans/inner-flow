@@ -1,0 +1,6 @@
+[     301ms] [WARNING] Origin trial controlled feature not enabled: 'language-model'. @ https://cdpn.io/zadvorsky/fullpage/BKJQep?anon=true:527
+[     301ms] [WARNING] Origin trial controlled feature not enabled: 'rewriter'. @ https://cdpn.io/zadvorsky/fullpage/BKJQep?anon=true:527
+[     301ms] [WARNING] Origin trial controlled feature not enabled: 'writer'. @ https://cdpn.io/zadvorsky/fullpage/BKJQep?anon=true:527
+[     341ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[     367ms] ReferenceError: THREE is not defined
+    at about:srcdoc:57:2
